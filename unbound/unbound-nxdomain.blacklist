@@ -9511,6 +9511,7 @@ local-zone: "taxiwear.com" always_nxdomain
 local-zone: "tc.ci123.com" always_nxdomain
 local-zone: "tclckrlu.com" always_nxdomain
 local-zone: "tdwandco.com" always_nxdomain
+local-zone: "teasernet.ru" always_nxdomain
 local-zone: "techixir.com" always_nxdomain
 local-zone: "teekeycee.in" always_nxdomain
 local-zone: "telwrite.com" always_nxdomain
@@ -19999,7 +20000,6 @@ local-zone: "ebis.ihistory.inc" always_nxdomain
 local-zone: "ebis.jobcan.ne.jp" always_nxdomain
 local-zone: "ebis.mamayaku.com" always_nxdomain
 local-zone: "ebrokerpartner.pl" always_nxdomain
-local-zone: "echo.teasernet.ru" always_nxdomain
 local-zone: "eclick.360doc.com" always_nxdomain
 local-zone: "ecstatic-rope.pro" always_nxdomain
 local-zone: "ecto-ecto-uno.com" always_nxdomain
@@ -25677,6 +25677,7 @@ local-zone: "infographicjourna.com" always_nxdomain
 local-zone: "informalequipment.pro" always_nxdomain
 local-zone: "inline.healthline.com" always_nxdomain
 local-zone: "inmarcadvertising.com" always_nxdomain
+local-zone: "insight.rakuten.co.jp" always_nxdomain
 local-zone: "instructiveengine.pro" always_nxdomain
 local-zone: "instructive-while.pro" always_nxdomain
 local-zone: "internationalstop.pro" always_nxdomain

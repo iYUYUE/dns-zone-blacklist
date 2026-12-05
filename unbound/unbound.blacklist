@@ -9511,6 +9511,7 @@ local-zone: "taxiwear.com" always_refuse
 local-zone: "tc.ci123.com" always_refuse
 local-zone: "tclckrlu.com" always_refuse
 local-zone: "tdwandco.com" always_refuse
+local-zone: "teasernet.ru" always_refuse
 local-zone: "techixir.com" always_refuse
 local-zone: "teekeycee.in" always_refuse
 local-zone: "telwrite.com" always_refuse
@@ -19999,7 +20000,6 @@ local-zone: "ebis.ihistory.inc" always_refuse
 local-zone: "ebis.jobcan.ne.jp" always_refuse
 local-zone: "ebis.mamayaku.com" always_refuse
 local-zone: "ebrokerpartner.pl" always_refuse
-local-zone: "echo.teasernet.ru" always_refuse
 local-zone: "eclick.360doc.com" always_refuse
 local-zone: "ecstatic-rope.pro" always_refuse
 local-zone: "ecto-ecto-uno.com" always_refuse
@@ -25677,6 +25677,7 @@ local-zone: "infographicjourna.com" always_refuse
 local-zone: "informalequipment.pro" always_refuse
 local-zone: "inline.healthline.com" always_refuse
 local-zone: "inmarcadvertising.com" always_refuse
+local-zone: "insight.rakuten.co.jp" always_refuse
 local-zone: "instructiveengine.pro" always_refuse
 local-zone: "instructive-while.pro" always_refuse
 local-zone: "internationalstop.pro" always_refuse
