@@ -2471,6 +2471,7 @@ zone "addlit.com" { type master; notify no; file "null.zone.file"; };
 zone "addmilk.nl" { type master; notify no; file "null.zone.file"; };
 zone "addoer.com" { type master; notify no; file "null.zone.file"; };
 zone "addoor.net" { type master; notify no; file "null.zone.file"; };
+zone "ad-drop.jp" { type master; notify no; file "null.zone.file"; };
 zone "ad.duga.jp" { type master; notify no; file "null.zone.file"; };
 zone "adello.com" { type master; notify no; file "null.zone.file"; };
 zone "adelva.com" { type master; notify no; file "null.zone.file"; };

@@ -2471,6 +2471,7 @@ local-zone: "addlit.com" always_refuse
 local-zone: "addmilk.nl" always_refuse
 local-zone: "addoer.com" always_refuse
 local-zone: "addoor.net" always_refuse
+local-zone: "ad-drop.jp" always_refuse
 local-zone: "ad.duga.jp" always_refuse
 local-zone: "adello.com" always_refuse
 local-zone: "adelva.com" always_refuse

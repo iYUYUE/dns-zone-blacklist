@@ -2471,6 +2471,7 @@ local-zone: "addlit.com" always_nxdomain
 local-zone: "addmilk.nl" always_nxdomain
 local-zone: "addoer.com" always_nxdomain
 local-zone: "addoor.net" always_nxdomain
+local-zone: "ad-drop.jp" always_nxdomain
 local-zone: "ad.duga.jp" always_nxdomain
 local-zone: "adello.com" always_nxdomain
 local-zone: "adelva.com" always_nxdomain
