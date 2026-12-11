@@ -766,7 +766,6 @@ local-zone: "sided.ai" always_nxdomain
 local-zone: "sided.co" always_nxdomain
 local-zone: "sift.com" always_nxdomain
 local-zone: "smi2.net" always_nxdomain
-local-zone: "sng.link" always_nxdomain
 local-zone: "socy.pro" always_nxdomain
 local-zone: "solta.io" always_nxdomain
 local-zone: "sophi.io" always_nxdomain
@@ -2267,6 +2266,7 @@ local-zone: "yexru.com" always_nxdomain
 local-zone: "yfzbn.com" always_nxdomain
 local-zone: "yi1mgo.ru" always_nxdomain
 local-zone: "yllix.com" always_nxdomain
+local-zone: "ylmav.com" always_nxdomain
 local-zone: "ylx-1.com" always_nxdomain
 local-zone: "ylx-2.com" always_nxdomain
 local-zone: "ylx-3.com" always_nxdomain
@@ -3013,6 +3013,7 @@ local-zone: "asccdn.com" always_nxdomain
 local-zone: "asgadmp.cc" always_nxdomain
 local-zone: "ashcdn.com" always_nxdomain
 local-zone: "ashhgo.com" always_nxdomain
+local-zone: "asiaso.org" always_nxdomain
 local-zone: "a.spyad.cc" always_nxdomain
 local-zone: "atedra.com" always_nxdomain
 local-zone: "atemda.com" always_nxdomain
@@ -3246,6 +3247,7 @@ local-zone: "cycsfe.com" always_nxdomain
 local-zone: "cyrady.com" always_nxdomain
 local-zone: "dadgah.org" always_nxdomain
 local-zone: "dagnar.com" always_nxdomain
+local-zone: "dagong.org" always_nxdomain
 local-zone: "dahxwf.com" always_nxdomain
 local-zone: "dalyio.com" always_nxdomain
 local-zone: "dalysb.com" always_nxdomain
@@ -3573,6 +3575,7 @@ local-zone: "ikikik.xyz" always_nxdomain
 local-zone: "imad24.com" always_nxdomain
 local-zone: "imgapp.top" always_nxdomain
 local-zone: "imgbum.net" always_nxdomain
+local-zone: "imkirh.com" always_nxdomain
 local-zone: "imprev.net" always_nxdomain
 local-zone: "inbake.com" always_nxdomain
 local-zone: "inmobi.com" always_nxdomain
@@ -3670,6 +3673,7 @@ local-zone: "kvidcq.com" always_nxdomain
 local-zone: "kvtaaa.top" always_nxdomain
 local-zone: "kwanko.com" always_nxdomain
 local-zone: "kwgefe.com" always_nxdomain
+local-zone: "k-words.io" always_nxdomain
 local-zone: "kwtrdd.com" always_nxdomain
 local-zone: "kwtyuv.com" always_nxdomain
 local-zone: "kxhhim.com" always_nxdomain
@@ -4482,6 +4486,7 @@ local-zone: "wishabi.ca" always_nxdomain
 local-zone: "wishfi.com" always_nxdomain
 local-zone: "wmcdpt.com" always_nxdomain
 local-zone: "wmpted.com" always_nxdomain
+local-zone: "wmpuem.com" always_nxdomain
 local-zone: "woobox.com" always_nxdomain
 local-zone: "wordads.co" always_nxdomain
 local-zone: "wosool.com" always_nxdomain
@@ -4521,6 +4526,7 @@ local-zone: "xktbdw.com" always_nxdomain
 local-zone: "xlfccb.com" always_nxdomain
 local-zone: "xlink3.com" always_nxdomain
 local-zone: "xlirdr.com" always_nxdomain
+local-zone: "xmgxxq.com" always_nxdomain
 local-zone: "xmlads.bid" always_nxdomain
 local-zone: "xmlads.com" always_nxdomain
 local-zone: "xmlppc.net" always_nxdomain
@@ -5487,6 +5493,7 @@ local-zone: "bildirt.com" always_nxdomain
 local-zone: "bimg.abv.bg" always_nxdomain
 local-zone: "bingads.com" always_nxdomain
 local-zone: "bingviz.com" always_nxdomain
+local-zone: "binswim.com" always_nxdomain
 local-zone: "bitcoadz.io" always_nxdomain
 local-zone: "bitmedia.io" always_nxdomain
 local-zone: "bitsngo.net" always_nxdomain
@@ -5704,6 +5711,7 @@ local-zone: "doyouad.com" always_nxdomain
 local-zone: "doyoudi.com" always_nxdomain
 local-zone: "dpdawg.mobi" always_nxdomain
 local-zone: "drawbrid.ge" always_nxdomain
+local-zone: "drawbut.com" always_nxdomain
 local-zone: "dreamadz.in" always_nxdomain
 local-zone: "ds7hds92.de" always_nxdomain
 local-zone: "dticash.com" always_nxdomain
@@ -6831,6 +6839,7 @@ local-zone: "wtg-ads.com" always_nxdomain
 local-zone: "wwiw.online" always_nxdomain
 local-zone: "wwsw.online" always_nxdomain
 local-zone: "x.amain.com" always_nxdomain
+local-zone: "xcisisoq.in" always_nxdomain
 local-zone: "xdxx.online" always_nxdomain
 local-zone: "xenonads.io" always_nxdomain
 local-zone: "xiaopay.net" always_nxdomain
@@ -8173,6 +8182,7 @@ local-zone: "critic.media" always_nxdomain
 local-zone: "crjugate.com" always_nxdomain
 local-zone: "crowlinc.com" always_nxdomain
 local-zone: "crushads.com" always_nxdomain
+local-zone: "css-load.com" always_nxdomain
 local-zone: "ctamedia.net" always_nxdomain
 local-zone: "ctsst.online" always_nxdomain
 local-zone: "cubepins.com" always_nxdomain
@@ -8269,6 +8279,7 @@ local-zone: "e00.uecdn.es" always_nxdomain
 local-zone: "e596ovi4.xyz" always_nxdomain
 local-zone: "eaiia.online" always_nxdomain
 local-zone: "earn4win.net" always_nxdomain
+local-zone: "earnvids.com" always_nxdomain
 local-zone: "earthups.com" always_nxdomain
 local-zone: "easy-ads.com" always_nxdomain
 local-zone: "ebesucher.de" always_nxdomain
@@ -8305,6 +8316,7 @@ local-zone: "erghsasq.top" always_nxdomain
 local-zone: "erniphiq.com" always_nxdomain
 local-zone: "ery7i2ca.xyz" always_nxdomain
 local-zone: "est-host.com" always_nxdomain
+local-zone: "evanthys.com" always_nxdomain
 local-zone: "eventige.com" always_nxdomain
 local-zone: "everestop.io" always_nxdomain
 local-zone: "eviljoin.pro" always_nxdomain
@@ -8500,6 +8512,7 @@ local-zone: "hgfsdzfs.com" always_nxdomain
 local-zone: "hhmako.cloud" always_nxdomain
 local-zone: "hiekeegi.com" always_nxdomain
 local-zone: "hightles.com" always_nxdomain
+local-zone: "hilllotus.me" always_nxdomain
 local-zone: "hlg-tech.com" always_nxdomain
 local-zone: "hlo7m83x.xyz" always_nxdomain
 local-zone: "hmpryf89.xyz" always_nxdomain
@@ -8610,6 +8623,7 @@ local-zone: "kadinfef.org" always_nxdomain
 local-zone: "kafaxojo.pro" always_nxdomain
 local-zone: "kastafor.com" always_nxdomain
 local-zone: "katprost.pro" always_nxdomain
+local-zone: "keenalto.com" always_nxdomain
 local-zone: "kelpgrid.com" always_nxdomain
 local-zone: "keraclya.com" always_nxdomain
 local-zone: "ketchapp.org" always_nxdomain
@@ -9083,6 +9097,7 @@ local-zone: "pr3sence.xyz" always_nxdomain
 local-zone: "p.rawqel.com" always_nxdomain
 local-zone: "prebid.cloud" always_nxdomain
 local-zone: "preclkmn.com" always_nxdomain
+local-zone: "preflect.com" always_nxdomain
 local-zone: "prelinker.lu" always_nxdomain
 local-zone: "premaads.net" always_nxdomain
 local-zone: "primebid.pro" always_nxdomain
@@ -9471,6 +9486,7 @@ local-zone: "spiketrap.io" always_nxdomain
 local-zone: "sportsads.nl" always_nxdomain
 local-zone: "spotmedia.in" always_nxdomain
 local-zone: "spotxcdn.com" always_nxdomain
+local-zone: "sppopups.com" always_nxdomain
 local-zone: "spry-cat.com" always_nxdomain
 local-zone: "spryshot.pro" always_nxdomain
 local-zone: "spry-tap.pro" always_nxdomain
@@ -9737,6 +9753,7 @@ local-zone: "wn4wztsx.xyz" always_nxdomain
 local-zone: "wn6x136h.xyz" always_nxdomain
 local-zone: "wofollow.com" always_nxdomain
 local-zone: "wolftain.com" always_nxdomain
+local-zone: "wootvain.com" always_nxdomain
 local-zone: "wordchip.com" always_nxdomain
 local-zone: "wovifohe.pro" always_nxdomain
 local-zone: "wry-boss.com" always_nxdomain
@@ -9862,6 +9879,7 @@ local-zone: "2fk0iss45c.ru" always_nxdomain
 local-zone: "2gwzdkjrtb.ru" always_nxdomain
 local-zone: "2h4els889.com" always_nxdomain
 local-zone: "2jbdrl8cf.com" always_nxdomain
+local-zone: "2ktraffic.com" always_nxdomain
 local-zone: "309groups.com" always_nxdomain
 local-zone: "328858prw.com" always_nxdomain
 local-zone: "339282bdb.com" always_nxdomain
@@ -10465,8 +10483,10 @@ local-zone: "alfasense.net" always_nxdomain
 local-zone: "alibabato.com" always_nxdomain
 local-zone: "a.likestar.cc" always_nxdomain
 local-zone: "all-essay.pro" always_nxdomain
+local-zone: "alljbads.live" always_nxdomain
 local-zone: "allstat-pp.ru" always_nxdomain
 local-zone: "altbeacon.org" always_nxdomain
+local-zone: "amidsince.com" always_nxdomain
 local-zone: "aml-group.com" always_nxdomain
 local-zone: "a.montafp.top" always_nxdomain
 local-zone: "ampclicks.com" always_nxdomain
@@ -10674,6 +10694,7 @@ local-zone: "briskedge.net" always_nxdomain
 local-zone: "britopush.com" always_nxdomain
 local-zone: "brn-ads.sa.cz" always_nxdomain
 local-zone: "brocode1s.com" always_nxdomain
+local-zone: "brrindeed.com" always_nxdomain
 local-zone: "btchoopla.com" always_nxdomain
 local-zone: "btds.zog.link" always_nxdomain
 local-zone: "btlreklam.com" always_nxdomain
@@ -10775,6 +10796,7 @@ local-zone: "confirmic.com" always_nxdomain
 local-zone: "connexity.com" always_nxdomain
 local-zone: "connextra.com" always_nxdomain
 local-zone: "consensad.com" always_nxdomain
+local-zone: "consentmo.com" always_nxdomain
 local-zone: "consoupow.com" always_nxdomain
 local-zone: "contextin.com" always_nxdomain
 local-zone: "contextly.com" always_nxdomain
@@ -11031,6 +11053,7 @@ local-zone: "fran.frvr.com" always_nxdomain
 local-zone: "freewheel.com" always_nxdomain
 local-zone: "freexmedia.de" always_nxdomain
 local-zone: "froggyads.com" always_nxdomain
+local-zone: "fs-loader.com" always_nxdomain
 local-zone: "fuastudio.com" always_nxdomain
 local-zone: "fullstaak.com" always_nxdomain
 local-zone: "fulltango.com" always_nxdomain
@@ -11136,6 +11159,7 @@ local-zone: "heypusher.com" always_nxdomain
 local-zone: "hhuobnajd.com" always_nxdomain
 local-zone: "hiddentop.pro" always_nxdomain
 local-zone: "highfivve.com" always_nxdomain
+local-zone: "hilllilac.com" always_nxdomain
 local-zone: "himediads.com" always_nxdomain
 local-zone: "hipewhilo.pro" always_nxdomain
 local-zone: "hippojump.com" always_nxdomain
@@ -11152,7 +11176,9 @@ local-zone: "hot-mob.co.jp" always_nxdomain
 local-zone: "hotplay.games" always_nxdomain
 local-zone: "hottopnow.com" always_nxdomain
 local-zone: "hottraffic.nl" always_nxdomain
+local-zone: "howphooey.com" always_nxdomain
 local-zone: "hs-banner.com" always_nxdomain
+local-zone: "html-load.com" always_nxdomain
 local-zone: "huamanlou.org" always_nxdomain
 local-zone: "hubeamily.com" always_nxdomain
 local-zone: "hueadsxml.com" always_nxdomain
@@ -11260,6 +11286,7 @@ local-zone: "k8.usefto.com" always_nxdomain
 local-zone: "kaizclick.com" always_nxdomain
 local-zone: "kanade-ad.net" always_nxdomain
 local-zone: "kaqweqrdf.com" always_nxdomain
+local-zone: "keennight.com" always_nxdomain
 local-zone: "keenquill.com" always_nxdomain
 local-zone: "kelt-195b.com" always_nxdomain
 local-zone: "kenduktur.com" always_nxdomain
@@ -11291,12 +11318,14 @@ local-zone: "kvcd7w375h.ru" always_nxdomain
 local-zone: "kvkqwgbgw.com" always_nxdomain
 local-zone: "lame-home.pro" always_nxdomain
 local-zone: "landkarts.com" always_nxdomain
+local-zone: "landsizes.com" always_nxdomain
 local-zone: "langrauoz.xyz" always_nxdomain
 local-zone: "lanky-man.pro" always_nxdomain
 local-zone: "lankywash.pro" always_nxdomain
 local-zone: "latinwayy.com" always_nxdomain
 local-zone: "launchbit.com" always_nxdomain
 local-zone: "lavisheat.com" always_nxdomain
+local-zone: "lazilytoo.com" always_nxdomain
 local-zone: "lazychord.com" always_nxdomain
 local-zone: "lazypecan.com" always_nxdomain
 local-zone: "lbandg.agency" always_nxdomain
@@ -11511,6 +11540,7 @@ local-zone: "nativendo.com" always_nxdomain
 local-zone: "nativeroll.tv" always_nxdomain
 local-zone: "nav.srcdn.xyz" always_nxdomain
 local-zone: "nbcsearch.com" always_nxdomain
+local-zone: "neatwheel.com" always_nxdomain
 local-zone: "neblotech.com" always_nxdomain
 local-zone: "negrusuze.pro" always_nxdomain
 local-zone: "negxkj5ca.com" always_nxdomain
@@ -11520,6 +11550,7 @@ local-zone: "neonsites.com" always_nxdomain
 local-zone: "netblue.media" always_nxdomain
 local-zone: "networkad.net" always_nxdomain
 local-zone: "network-n.com" always_nxdomain
+local-zone: "neverveto.com" always_nxdomain
 local-zone: "newage.agency" always_nxdomain
 local-zone: "newbesthd.pro" always_nxdomain
 local-zone: "newsochub.com" always_nxdomain
@@ -11615,6 +11646,7 @@ local-zone: "ouradvert.com" always_nxdomain
 local-zone: "outseylor.com" always_nxdomain
 local-zone: "ouverchur.com" always_nxdomain
 local-zone: "overmewer.com" always_nxdomain
+local-zone: "ownbricks.com" always_nxdomain
 local-zone: "ox.techart.ru" always_nxdomain
 local-zone: "oysaver.space" always_nxdomain
 local-zone: "oysleek.space" always_nxdomain
@@ -11643,6 +11675,7 @@ local-zone: "pepperrun.com" always_nxdomain
 local-zone: "perfmelab.com" always_nxdomain
 local-zone: "performcb.com" always_nxdomain
 local-zone: "performoo.com" always_nxdomain
+local-zone: "pergerbil.com" always_nxdomain
 local-zone: "permaleads.ch" always_nxdomain
 local-zone: "permission.io" always_nxdomain
 local-zone: "permutive.app" always_nxdomain
@@ -11843,6 +11876,7 @@ local-zone: "realtyww.info" always_nxdomain
 local-zone: "reco.slike.in" always_nxdomain
 local-zone: "recreativ.com" always_nxdomain
 local-zone: "reddot.com.kh" always_nxdomain
+local-zone: "referwhen.com" always_nxdomain
 local-zone: "refpa3665.com" always_nxdomain
 local-zone: "regexmail.com" always_nxdomain
 local-zone: "regie.5by5.fr" always_nxdomain
@@ -12164,6 +12198,7 @@ local-zone: "thisisdax.com" always_nxdomain
 local-zone: "thojodawi.pro" always_nxdomain
 local-zone: "tick-tock.net" always_nxdomain
 local-zone: "tidy-idea.com" always_nxdomain
+local-zone: "timestorn.com" always_nxdomain
 local-zone: "tinyswans.com" always_nxdomain
 local-zone: "tinyworth.pro" always_nxdomain
 local-zone: "titanads1.com" always_nxdomain
@@ -12192,6 +12227,7 @@ local-zone: "trackifyy.com" always_nxdomain
 local-zone: "tradblock.com" always_nxdomain
 local-zone: "tradeleads.su" always_nxdomain
 local-zone: "traffaret.com" always_nxdomain
+local-zone: "trafficav.com" always_nxdomain
 local-zone: "trafficox.com" always_nxdomain
 local-zone: "trafficvn.com" always_nxdomain
 local-zone: "trafflife.com" always_nxdomain
@@ -12340,6 +12376,7 @@ local-zone: "wigzopush.com" always_nxdomain
 local-zone: "wild-army.com" always_nxdomain
 local-zone: "wildcourt.pro" always_nxdomain
 local-zone: "windsplay.com" always_nxdomain
+local-zone: "wingafter.com" always_nxdomain
 local-zone: "wink.eham.net" always_nxdomain
 local-zone: "winkleads.com" always_nxdomain
 local-zone: "wisermapp.com" always_nxdomain
@@ -12404,6 +12441,7 @@ local-zone: "yqg0rv8p35.ru" always_nxdomain
 local-zone: "z14tututu.com" always_nxdomain
 local-zone: "zbyynuew9g.ru" always_nxdomain
 local-zone: "zendplace.pro" always_nxdomain
+local-zone: "zestyalto.com" always_nxdomain
 local-zone: "zhibo128x.xyz" always_nxdomain
 local-zone: "zitaptugo.com" always_nxdomain
 local-zone: "zodiacare.com" always_nxdomain
@@ -12618,6 +12656,7 @@ local-zone: "adnimation.com" always_nxdomain
 local-zone: "adn.meinsol.de" always_nxdomain
 local-zone: "adnologies.com" always_nxdomain
 local-zone: "ad.nubesol.net" always_nxdomain
+local-zone: "adone.yicha.jp" always_nxdomain
 local-zone: "adonstudio.com" always_nxdomain
 local-zone: "adoperator.com" always_nxdomain
 local-zone: "adopslatam.com" always_nxdomain
@@ -12916,6 +12955,7 @@ local-zone: "agonyshark.com" always_nxdomain
 local-zone: "agorahtag.tech" always_nxdomain
 local-zone: "a.gripi.online" always_nxdomain
 local-zone: "a.guidehub.lol" always_nxdomain
+local-zone: "ahuramazda.org" always_nxdomain
 local-zone: "aihouboort.net" always_nxdomain
 local-zone: "aimventure.com" always_nxdomain
 local-zone: "airvertise.com" always_nxdomain
@@ -13042,6 +13082,7 @@ local-zone: "beaconpush.com" always_nxdomain
 local-zone: "bearscutte.com" always_nxdomain
 local-zone: "beavertron.com" always_nxdomain
 local-zone: "bebreloomr.com" always_nxdomain
+local-zone: "becausepop.com" always_nxdomain
 local-zone: "bechatotan.com" always_nxdomain
 local-zone: "becuboneor.com" always_nxdomain
 local-zone: "be.forklift.de" always_nxdomain
@@ -13051,6 +13092,7 @@ local-zone: "bentengine.com" always_nxdomain
 local-zone: "bepixel.net.br" always_nxdomain
 local-zone: "best-cream.pro" always_nxdomain
 local-zone: "betasaurus.com" always_nxdomain
+local-zone: "betweenbrr.com" always_nxdomain
 local-zone: "bidbuddy.co.in" always_nxdomain
 local-zone: "bidder.gamx.io" always_nxdomain
 local-zone: "biddingwin.com" always_nxdomain
@@ -13061,6 +13103,7 @@ local-zone: "bidtheatre.com" always_nxdomain
 local-zone: "bigbbrands.com" always_nxdomain
 local-zone: "bigbears.co.in" always_nxdomain
 local-zone: "bigdeal.agency" always_nxdomain
+local-zone: "bikeparade.net" always_nxdomain
 local-zone: "bildirimat.com" always_nxdomain
 local-zone: "billilink.site" always_nxdomain
 local-zone: "binarykite.com" always_nxdomain
@@ -13287,6 +13330,7 @@ local-zone: "cp.teslamag.de" always_nxdomain
 local-zone: "cp.vorname.com" always_nxdomain
 local-zone: "cqubemedia.com" always_nxdomain
 local-zone: "craftydish.com" always_nxdomain
+local-zone: "cramminion.com" always_nxdomain
 local-zone: "crazyrocket.io" always_nxdomain
 local-zone: "crcgrilses.com" always_nxdomain
 local-zone: "crealytics.com" always_nxdomain
@@ -13456,6 +13500,7 @@ local-zone: "eventsmall.com" always_nxdomain
 local-zone: "evenyippee.com" always_nxdomain
 local-zone: "everestads.net" always_nxdomain
 local-zone: "exactdrive.com" always_nxdomain
+local-zone: "exceptlone.com" always_nxdomain
 local-zone: "exchangead.com" always_nxdomain
 local-zone: "exmainclck.com" always_nxdomain
 local-zone: "expertcity.com" always_nxdomain
@@ -13498,6 +13543,7 @@ local-zone: "filetarget.com" always_nxdomain
 local-zone: "filetarget.net" always_nxdomain
 local-zone: "fillthemap.com" always_nxdomain
 local-zone: "financeads.net" always_nxdomain
+local-zone: "findingmid.com" always_nxdomain
 local-zone: "fine-sweet.pro" always_nxdomain
 local-zone: "fingereach.com" always_nxdomain
 local-zone: "firm-motor.com" always_nxdomain
@@ -13801,6 +13847,7 @@ local-zone: "kimiagroup.com" always_nxdomain
 local-zone: "kingaceweb.com" always_nxdomain
 local-zone: "kitetuning.com" always_nxdomain
 local-zone: "knownmatch.com" always_nxdomain
+local-zone: "koalaglade.com" always_nxdomain
 local-zone: "kreativead.com" always_nxdomain
 local-zone: "krelaymail.com" always_nxdomain
 local-zone: "krushmedia.com" always_nxdomain
@@ -13830,6 +13877,7 @@ local-zone: "leftcandle.com" always_nxdomain
 local-zone: "legalads.co.uk" always_nxdomain
 local-zone: "legerikath.com" always_nxdomain
 local-zone: "legikqw6ps.com" always_nxdomain
+local-zone: "lendhassle.com" always_nxdomain
 local-zone: "letsconnect.at" always_nxdomain
 local-zone: "lifestreet.com" always_nxdomain
 local-zone: "likablefix.pro" always_nxdomain
@@ -14020,6 +14068,7 @@ local-zone: "nasmedia.co.kr" always_nxdomain
 local-zone: "nationalads.in" always_nxdomain
 local-zone: "nativespot.com" always_nxdomain
 local-zone: "nautubone.info" always_nxdomain
+local-zone: "neatcosmos.com" always_nxdomain
 local-zone: "neat-crash.pro" always_nxdomain
 local-zone: "neatsignal.pro" always_nxdomain
 local-zone: "nebulahq.click" always_nxdomain
@@ -14040,6 +14089,7 @@ local-zone: "newsbotnet.com" always_nxdomain
 local-zone: "newspassid.com" always_nxdomain
 local-zone: "newstarads.com" always_nxdomain
 local-zone: "nexus-soft.org" always_nxdomain
+local-zone: "nicelyeven.com" always_nxdomain
 local-zone: "nicelyfrom.com" always_nxdomain
 local-zone: "nimbleplot.com" always_nxdomain
 local-zone: "nobbymedia.com" always_nxdomain
@@ -14187,6 +14237,7 @@ local-zone: "poisedarmy.com" always_nxdomain
 local-zone: "poisedfuel.com" always_nxdomain
 local-zone: "polarmobile.ca" always_nxdomain
 local-zone: "polite-win.pro" always_nxdomain
+local-zone: "poorlylift.com" always_nxdomain
 local-zone: "poorstress.pro" always_nxdomain
 local-zone: "popconvert.com" always_nxdomain
 local-zone: "popdowncash.de" always_nxdomain
@@ -14285,6 +14336,7 @@ local-zone: "qa.hdclips.fun" always_nxdomain
 local-zone: "qaso-fey.space" always_nxdomain
 local-zone: "qelllwrite.com" always_nxdomain
 local-zone: "q.pairies.site" always_nxdomain
+local-zone: "quahowever.com" always_nxdomain
 local-zone: "quaintlake.com" always_nxdomain
 local-zone: "quantumads.com" always_nxdomain
 local-zone: "quattro.agency" always_nxdomain
@@ -14359,6 +14411,7 @@ local-zone: "riperemote.com" always_nxdomain
 local-zone: "rivenspire.com" always_nxdomain
 local-zone: "rixbeedesk.com" always_nxdomain
 local-zone: "r.konelg.click" always_nxdomain
+local-zone: "robustbass.com" always_nxdomain
 local-zone: "rocketpush.net" always_nxdomain
 local-zone: "rollgosize.com" always_nxdomain
 local-zone: "rotate4all.com" always_nxdomain
@@ -14431,6 +14484,7 @@ local-zone: "sharemyads.com" always_nxdomain
 local-zone: "shareusads.com" always_nxdomain
 local-zone: "sharkskids.com" always_nxdomain
 local-zone: "shestugele.pro" always_nxdomain
+local-zone: "shinyspice.com" always_nxdomain
 local-zone: "shishewybe.pro" always_nxdomain
 local-zone: "showcasead.com" always_nxdomain
 local-zone: "showheroes.com" always_nxdomain
@@ -14443,6 +14497,7 @@ local-zone: "signalaiml.com" always_nxdomain
 local-zone: "signature24.in" always_nxdomain
 local-zone: "silver-pen.pro" always_nxdomain
 local-zone: "silverpush.com" always_nxdomain
+local-zone: "similaroof.com" always_nxdomain
 local-zone: "sinkportal.com" always_nxdomain
 local-zone: "siteowners.com" always_nxdomain
 local-zone: "s.jummnert.com" always_nxdomain
@@ -14459,6 +14514,7 @@ local-zone: "smartology.net" always_nxdomain
 local-zone: "smartstalk.com" always_nxdomain
 local-zone: "smartstream.tv" always_nxdomain
 local-zone: "smartytouch.co" always_nxdomain
+local-zone: "smoothhmph.com" always_nxdomain
 local-zone: "snacktoken.com" always_nxdomain
 local-zone: "snapengage.com" always_nxdomain
 local-zone: "snapwidget.com" always_nxdomain
@@ -14584,6 +14640,7 @@ local-zone: "teotelecom.com" always_nxdomain
 local-zone: "testsite34.com" always_nxdomain
 local-zone: "tetramedia.org" always_nxdomain
 local-zone: "tettacrown.com" always_nxdomain
+local-zone: "thatopenly.com" always_nxdomain
 local-zone: "theadbuddy.com" always_nxdomain
 local-zone: "theadgirls.com" always_nxdomain
 local-zone: "theadstars.com" always_nxdomain
@@ -14863,6 +14920,7 @@ local-zone: "zipthelake.com" always_nxdomain
 local-zone: "ztxelcrseu.com" always_nxdomain
 local-zone: "zynashipty.pro" always_nxdomain
 local-zone: "zysheptany.com" always_nxdomain
+local-zone: "07c225f3.online" always_nxdomain
 local-zone: "100ktraffic.com" always_nxdomain
 local-zone: "19mobigroup.com" always_nxdomain
 local-zone: "1clickpopup.com" always_nxdomain
@@ -14908,6 +14966,7 @@ local-zone: "abc12385587.com" always_nxdomain
 local-zone: "abc27661958.com" always_nxdomain
 local-zone: "abc67758729.com" always_nxdomain
 local-zone: "abc.superbet.rs" always_nxdomain
+local-zone: "aboardyahoo.com" always_nxdomain
 local-zone: "abosoutas.click" always_nxdomain
 local-zone: "aboutcorgis.com" always_nxdomain
 local-zone: "abraco-debra.be" always_nxdomain
@@ -15438,6 +15497,7 @@ local-zone: "b98.yahoo.co.jp" always_nxdomain
 local-zone: "b99.yahoo.co.jp" always_nxdomain
 local-zone: "backtension.com" always_nxdomain
 local-zone: "baderrutter.com" always_nxdomain
+local-zone: "badgertulip.com" always_nxdomain
 local-zone: "bagsurprise.com" always_nxdomain
 local-zone: "banbuyserve.com" always_nxdomain
 local-zone: "banerpanel.live" always_nxdomain
@@ -15535,6 +15595,7 @@ local-zone: "bop-bop-bam.com" always_nxdomain
 local-zone: "botstoptech.com" always_nxdomain
 local-zone: "botstopzone.com" always_nxdomain
 local-zone: "bovo40ram2m.xyz" always_nxdomain
+local-zone: "bowlingpish.com" always_nxdomain
 local-zone: "boxandcover.com" always_nxdomain
 local-zone: "bradshawads.com" always_nxdomain
 local-zone: "brandmovers.net" always_nxdomain
@@ -15553,6 +15614,7 @@ local-zone: "burgnetwork.com" always_nxdomain
 local-zone: "burnmediaco.com" always_nxdomain
 local-zone: "busktraffic.com" always_nxdomain
 local-zone: "busybabybee.com" always_nxdomain
+local-zone: "butcornyyet.com" always_nxdomain
 local-zone: "buypixelads.com" always_nxdomain
 local-zone: "buzzaoutlet.com" always_nxdomain
 local-zone: "byfoongusor.com" always_nxdomain
@@ -15598,6 +15660,7 @@ local-zone: "cdn.tech426.com" always_nxdomain
 local-zone: "cdn.thehinh.com" always_nxdomain
 local-zone: "cdn.vidsdot.com" always_nxdomain
 local-zone: "cecmoumtoor.net" always_nxdomain
+local-zone: "certainwing.com" always_nxdomain
 local-zone: "ceylonmedia.com" always_nxdomain
 local-zone: "cfad.1agency.de" always_nxdomain
 local-zone: "chachophigy.pro" always_nxdomain
@@ -15680,6 +15743,7 @@ local-zone: "cornyspeech.com" always_nxdomain
 local-zone: "corny-swing.pro" always_nxdomain
 local-zone: "couplingads.net" always_nxdomain
 local-zone: "cowbelltime.com" always_nxdomain
+local-zone: "coyoteshell.com" always_nxdomain
 local-zone: "cp.adslzone.net" always_nxdomain
 local-zone: "cp.anime2you.de" always_nxdomain
 local-zone: "cp.autofacil.es" always_nxdomain
@@ -15850,6 +15914,7 @@ local-zone: "eightgreens.com" always_nxdomain
 local-zone: "eighthlayer.net" always_nxdomain
 local-zone: "eikegolehem.com" always_nxdomain
 local-zone: "elativeknut.cfd" always_nxdomain
+local-zone: "elegantcone.com" always_nxdomain
 local-zone: "elementaltv.com" always_nxdomain
 local-zone: "elitebidder.com" always_nxdomain
 local-zone: "elowriderst.com" always_nxdomain
@@ -15943,6 +16008,7 @@ local-zone: "fng-ads.fox.com" always_nxdomain
 local-zone: "focusedquit.pro" always_nxdomain
 local-zone: "followistic.com" always_nxdomain
 local-zone: "fond-wealth.pro" always_nxdomain
+local-zone: "fooeyunsung.com" always_nxdomain
 local-zone: "forbrugerliv.dk" always_nxdomain
 local-zone: "forkedspare.com" always_nxdomain
 local-zone: "forsakenmom.pro" always_nxdomain
@@ -15992,6 +16058,8 @@ local-zone: "getnebula.click" always_nxdomain
 local-zone: "getpopunder.com" always_nxdomain
 local-zone: "getrichcash.com" always_nxdomain
 local-zone: "ggreatstuff.com" always_nxdomain
+local-zone: "gifteddonut.com" always_nxdomain
+local-zone: "giftedlemon.com" always_nxdomain
 local-zone: "gigabitadex.com" always_nxdomain
 local-zone: "gjanedesign.com" always_nxdomain
 local-zone: "glasscoyote.com" always_nxdomain
@@ -16026,6 +16094,7 @@ local-zone: "gravitygive.com" always_nxdomain
 local-zone: "gravitykick.com" always_nxdomain
 local-zone: "graythought.pro" always_nxdomain
 local-zone: "great-coach.pro" always_nxdomain
+local-zone: "greatlyamid.com" always_nxdomain
 local-zone: "greedcdnads.com" always_nxdomain
 local-zone: "greedseed.world" always_nxdomain
 local-zone: "greentrafsa.com" always_nxdomain
@@ -16206,9 +16275,11 @@ local-zone: "leadsbridge.com" always_nxdomain
 local-zone: "leadshuttle.com" always_nxdomain
 local-zone: "leadsmonitor.io" always_nxdomain
 local-zone: "lekipoludzku.pl" always_nxdomain
+local-zone: "leopardmoss.com" always_nxdomain
 local-zone: "levisanford.com" always_nxdomain
 local-zone: "lhvmt5et8vq0.ru" always_nxdomain
 local-zone: "lifterpopup.com" always_nxdomain
+local-zone: "likewiseoff.com" always_nxdomain
 local-zone: "lilydreamer.com" always_nxdomain
 local-zone: "limpingfish.pro" always_nxdomain
 local-zone: "limpreading.com" always_nxdomain
@@ -16219,6 +16290,7 @@ local-zone: "linkexchange.ru" always_nxdomain
 local-zone: "liquidfire.mobi" always_nxdomain
 local-zone: "lirgockoagh.com" always_nxdomain
 local-zone: "livehelpnow.net" always_nxdomain
+local-zone: "livelycanoe.com" always_nxdomain
 local-zone: "livenetlife.com" always_nxdomain
 local-zone: "live.publyt.com" always_nxdomain
 local-zone: "live.qwirlz.com" always_nxdomain
@@ -16382,6 +16454,7 @@ local-zone: "novel-bread.pro" always_nxdomain
 local-zone: "novel-cross.pro" always_nxdomain
 local-zone: "novel-point.pro" always_nxdomain
 local-zone: "nowinteract.com" always_nxdomain
+local-zone: "nowrampepic.com" always_nxdomain
 local-zone: "nsfwtraffic.com" always_nxdomain
 local-zone: "nuffnang.com.sg" always_nxdomain
 local-zone: "numb-cancel.pro" always_nxdomain
@@ -16402,6 +16475,7 @@ local-zone: "octaneblood.com" always_nxdomain
 local-zone: "offermatica.com" always_nxdomain
 local-zone: "offfurreton.com" always_nxdomain
 local-zone: "ogle-0740lb.com" always_nxdomain
+local-zone: "ogumsharper.cfd" always_nxdomain
 local-zone: "oktranhfyfa.com" always_nxdomain
 local-zone: "oldercdncom.com" always_nxdomain
 local-zone: "omanyrelurl.org" always_nxdomain
@@ -16598,6 +16672,7 @@ local-zone: "qmogjaezcv.club" always_nxdomain
 local-zone: "qo-ni-tye.space" always_nxdomain
 local-zone: "quadquality.com" always_nxdomain
 local-zone: "quadrantppc.com" always_nxdomain
+local-zone: "quailspruce.com" always_nxdomain
 local-zone: "qualiclicks.com" always_nxdomain
 local-zone: "quanta-wave.com" always_nxdomain
 local-zone: "quartermedia.de" always_nxdomain
@@ -16609,6 +16684,7 @@ local-zone: "quicklyedit.com" always_nxdomain
 local-zone: "quicktattoo.com" always_nxdomain
 local-zone: "quiet-071b.info" always_nxdomain
 local-zone: "quirkybliss.com" always_nxdomain
+local-zone: "quitcertify.com" always_nxdomain
 local-zone: "r7.pub2.oliv.fr" always_nxdomain
 local-zone: "raagnaaiads.com" always_nxdomain
 local-zone: "radar11ab.co.uk" always_nxdomain
@@ -16965,6 +17041,8 @@ local-zone: "topvidstore.com" always_nxdomain
 local-zone: "tornmonitor.pro" always_nxdomain
 local-zone: "toughfather.pro" always_nxdomain
 local-zone: "touristfuel.com" always_nxdomain
+local-zone: "tousesabbr.cyou" always_nxdomain
+local-zone: "towardmould.com" always_nxdomain
 local-zone: "toytakeover.com" always_nxdomain
 local-zone: "tpcdnde88de.com" always_nxdomain
 local-zone: "tpladserver.com" always_nxdomain
@@ -17023,6 +17101,7 @@ local-zone: "tubetraffic.com" always_nxdomain
 local-zone: "turbobanner.com" always_nxdomain
 local-zone: "tur-tur-key.com" always_nxdomain
 local-zone: "tvtelemetrie.de" always_nxdomain
+local-zone: "twistletwo.rest" always_nxdomain
 local-zone: "two.iugbhsu.com" always_nxdomain
 local-zone: "tyadnetwork.com" always_nxdomain
 local-zone: "typepredict.com" always_nxdomain
@@ -17043,6 +17122,7 @@ local-zone: "unitedscans.com" always_nxdomain
 local-zone: "unknownidea.com" always_nxdomain
 local-zone: "unrulymedia.com" always_nxdomain
 local-zone: "unrulyvideo.com" always_nxdomain
+local-zone: "untrueedwin.cfd" always_nxdomain
 local-zone: "upgradeyoga.com" always_nxdomain
 local-zone: "upscale.digital" always_nxdomain
 local-zone: "upscalemena.com" always_nxdomain
@@ -17117,6 +17197,7 @@ local-zone: "westpalmweb.com" always_nxdomain
 local-zone: "westseven.media" always_nxdomain
 local-zone: "whamuthygle.com" always_nxdomain
 local-zone: "whichfreely.com" always_nxdomain
+local-zone: "whichunless.com" always_nxdomain
 local-zone: "whiskerlake.com" always_nxdomain
 local-zone: "whitbyspace.com" always_nxdomain
 local-zone: "whitetrafsa.com" always_nxdomain
@@ -17131,6 +17212,7 @@ local-zone: "windingmeat.pro" always_nxdomain
 local-zone: "wingedphoto.com" always_nxdomain
 local-zone: "wisernotify.com" always_nxdomain
 local-zone: "wns.windows.com" always_nxdomain
+local-zone: "worstcommon.com" always_nxdomain
 local-zone: "wowboosters.com" always_nxdomain
 local-zone: "woxcreative.com" always_nxdomain
 local-zone: "wrongscreen.com" always_nxdomain
@@ -17618,6 +17700,7 @@ local-zone: "adyourservice.nl" always_nxdomain
 local-zone: "adzens.vluxo.com" always_nxdomain
 local-zone: "adzonestatic.com" always_nxdomain
 local-zone: "afftrk.xlbet.com" always_nxdomain
+local-zone: "aforenowpear.com" always_nxdomain
 local-zone: "a.frezeporn.site" always_nxdomain
 local-zone: "agcdn.divcom.com" always_nxdomain
 local-zone: "agencyapollo.com" always_nxdomain
@@ -17640,6 +17723,7 @@ local-zone: "alb.undermeh.com" always_nxdomain
 local-zone: "allmediadesk.com" always_nxdomain
 local-zone: "alwaysahorse.com" always_nxdomain
 local-zone: "a.mojalekaren.sk" always_nxdomain
+local-zone: "amusedradish.com" always_nxdomain
 local-zone: "analogwonder.com" always_nxdomain
 local-zone: "analytics.bp.com" always_nxdomain
 local-zone: "anchored-dig.com" always_nxdomain
@@ -17674,6 +17758,7 @@ local-zone: "aronadigital.com" always_nxdomain
 local-zone: "arrivegrowth.com" always_nxdomain
 local-zone: "articledemon.com" always_nxdomain
 local-zone: "artilleryads.com" always_nxdomain
+local-zone: "artisticsway.com" always_nxdomain
 local-zone: "ar.transhero.com" always_nxdomain
 local-zone: "arvigorothan.com" always_nxdomain
 local-zone: "as62wl63346.rest" always_nxdomain
@@ -17702,6 +17787,7 @@ local-zone: "atanx.alicdn.com" always_nxdomain
 local-zone: "at-app.cdntvn.pl" always_nxdomain
 local-zone: "atenvarsity.rest" always_nxdomain
 local-zone: "atgenesecton.com" always_nxdomain
+local-zone: "atopooflumpy.com" always_nxdomain
 local-zone: "auctionnudge.com" always_nxdomain
 local-zone: "audiencelogy.com" always_nxdomain
 local-zone: "audiencemedia.tv" always_nxdomain
@@ -17741,6 +17827,7 @@ local-zone: "batecrowle.click" always_nxdomain
 local-zone: "bbstatic.ign.com" always_nxdomain
 local-zone: "bconstructor.com" always_nxdomain
 local-zone: "bdadsnetwork.com" always_nxdomain
+local-zone: "beraymoonway.com" always_nxdomain
 local-zone: "betotodileon.com" always_nxdomain
 local-zone: "bewitchedpin.pro" always_nxdomain
 local-zone: "b.getoutfrom.com" always_nxdomain
@@ -17792,6 +17879,7 @@ local-zone: "broadcastads.biz" always_nxdomain
 local-zone: "brunchforher.com" always_nxdomain
 local-zone: "bubbleads.com.au" always_nxdomain
 local-zone: "bubblyaction.com" always_nxdomain
+local-zone: "bubblyharbor.com" always_nxdomain
 local-zone: "bubblysister.pro" always_nxdomain
 local-zone: "bubblytennis.pro" always_nxdomain
 local-zone: "budgetsim.racing" always_nxdomain
@@ -17838,6 +17926,7 @@ local-zone: "cdn.laweekly.com" always_nxdomain
 local-zone: "cdn.sloppy67.com" always_nxdomain
 local-zone: "cedatoplayer.com" always_nxdomain
 local-zone: "cedexis-test.com" always_nxdomain
+local-zone: "certainsugar.com" always_nxdomain
 local-zone: "chain7373.online" always_nxdomain
 local-zone: "chairsdonkey.com" always_nxdomain
 local-zone: "chaosmonitor.com" always_nxdomain
@@ -17885,6 +17974,7 @@ local-zone: "commercemedia.tv" always_nxdomain
 local-zone: "commercemedia.us" always_nxdomain
 local-zone: "common-brush.com" always_nxdomain
 local-zone: "common-smile.pro" always_nxdomain
+local-zone: "concretehawk.com" always_nxdomain
 local-zone: "confiant.msn.com" always_nxdomain
 local-zone: "connecthedot.com" always_nxdomain
 local-zone: "console.wwoz.org" always_nxdomain
@@ -17942,11 +18032,13 @@ local-zone: "cruel-tongue.pro" always_nxdomain
 local-zone: "cryptocalls.care" always_nxdomain
 local-zone: "culture-book.com" always_nxdomain
 local-zone: "curiousmetal.com" always_nxdomain
+local-zone: "curryheroine.com" always_nxdomain
 local-zone: "cutescale.online" always_nxdomain
 local-zone: "cyberbulevar.com" always_nxdomain
 local-zone: "cybertronads.com" always_nxdomain
 local-zone: "daily.abasto.com" always_nxdomain
 local-zone: "dailylatinas.com" always_nxdomain
+local-zone: "daintilyrare.com" always_nxdomain
 local-zone: "damaged-unit.pro" always_nxdomain
 local-zone: "darchermedia.com" always_nxdomain
 local-zone: "data-driven.info" always_nxdomain
@@ -17964,6 +18056,7 @@ local-zone: "demandsmedia.com" always_nxdomain
 local-zone: "demetramedia.com" always_nxdomain
 local-zone: "dental-human.com" always_nxdomain
 local-zone: "dependentbar.pro" always_nxdomain
+local-zone: "deployfondly.com" always_nxdomain
 local-zone: "dev-applovin.com" always_nxdomain
 local-zone: "devotedwhile.com" always_nxdomain
 local-zone: "dev.tbllprem.com" always_nxdomain
@@ -18003,6 +18096,7 @@ local-zone: "drearyflower.pro" always_nxdomain
 local-zone: "driftingchef.com" always_nxdomain
 local-zone: "driftstreams.com" always_nxdomain
 local-zone: "dsp-redirect.com" always_nxdomain
+local-zone: "eagleblossom.com" always_nxdomain
 local-zone: "earlyfortune.pro" always_nxdomain
 local-zone: "easynewsify.cyou" always_nxdomain
 local-zone: "easyplatform.com" always_nxdomain
@@ -18049,6 +18143,7 @@ local-zone: "explodclikmn.com" always_nxdomain
 local-zone: "exportdialog.com" always_nxdomain
 local-zone: "extra.treddi.com" always_nxdomain
 local-zone: "extremereach.com" always_nxdomain
+local-zone: "eyelinerfrom.com" always_nxdomain
 local-zone: "factor-eleven.de" always_nxdomain
 local-zone: "failingforce.pro" always_nxdomain
 local-zone: "faithlifeads.com" always_nxdomain
@@ -18059,7 +18154,6 @@ local-zone: "famous-slide.com" always_nxdomain
 local-zone: "fancyhighway.pro" always_nxdomain
 local-zone: "fatherly-eat.pro" always_nxdomain
 local-zone: "favor080227.shop" always_nxdomain
-local-zone: "fb.html-load.com" always_nxdomain
 local-zone: "fehu-amulet.info" always_nxdomain
 local-zone: "feline-angle.pro" always_nxdomain
 local-zone: "fenoofaussut.net" always_nxdomain
@@ -18088,6 +18182,7 @@ local-zone: "flashtexting.com" always_nxdomain
 local-zone: "flawed-earth.pro" always_nxdomain
 local-zone: "flexlinkspro.com" always_nxdomain
 local-zone: "flexplatform.net" always_nxdomain
+local-zone: "flintsaruke.rest" always_nxdomain
 local-zone: "flippanttale.com" always_nxdomain
 local-zone: "floitcarites.com" always_nxdomain
 local-zone: "floodedpixel.com" always_nxdomain
@@ -18101,6 +18196,7 @@ local-zone: "followfarrow.com" always_nxdomain
 local-zone: "fond-problem.pro" always_nxdomain
 local-zone: "forcefulwest.com" always_nxdomain
 local-zone: "forevergears.com" always_nxdomain
+local-zone: "forsweareven.com" always_nxdomain
 local-zone: "fortaillowon.com" always_nxdomain
 local-zone: "foundryideas.com" always_nxdomain
 local-zone: "fractalcoast.com" always_nxdomain
@@ -18142,6 +18238,7 @@ local-zone: "gettheagency.com" always_nxdomain
 local-zone: "ghanchimedia.com" always_nxdomain
 local-zone: "giant-league.pro" always_nxdomain
 local-zone: "giftbox.asus.com" always_nxdomain
+local-zone: "giftedbamboo.com" always_nxdomain
 local-zone: "giftedworker.pro" always_nxdomain
 local-zone: "giocodiparole.it" always_nxdomain
 local-zone: "giving-paint.com" always_nxdomain
@@ -18194,6 +18291,7 @@ local-zone: "graciousitem.pro" always_nxdomain
 local-zone: "grandkingdom.com" always_nxdomain
 local-zone: "granulardear.pro" always_nxdomain
 local-zone: "granulargame.com" always_nxdomain
+local-zone: "gratefuldawn.com" always_nxdomain
 local-zone: "grave-orange.pro" always_nxdomain
 local-zone: "grayscaleart.com" always_nxdomain
 local-zone: "greedy-crash.pro" always_nxdomain
@@ -18622,6 +18720,7 @@ local-zone: "polishedwing.pro" always_nxdomain
 local-zone: "popdemission.com" always_nxdomain
 local-zone: "popmonetizer.com" always_nxdomain
 local-zone: "popmonetizer.net" always_nxdomain
+local-zone: "poppyrimpace.com" always_nxdomain
 local-zone: "popular-swim.pro" always_nxdomain
 local-zone: "popunderonly.com" always_nxdomain
 local-zone: "popunderstar.com" always_nxdomain
@@ -18667,6 +18766,7 @@ local-zone: "protectscape.com" always_nxdomain
 local-zone: "proud-branch.pro" always_nxdomain
 local-zone: "providedwell.com" always_nxdomain
 local-zone: "p.russ-porno.net" always_nxdomain
+local-zone: "pssthumidity.com" always_nxdomain
 local-zone: "ptoamtoucoay.com" always_nxdomain
 local-zone: "ptr.thesun.co.uk" always_nxdomain
 local-zone: "pubfuture-ad.com" always_nxdomain
@@ -19037,6 +19137,7 @@ local-zone: "thisisglobal.com" always_nxdomain
 local-zone: "thrifty-race.pro" always_nxdomain
 local-zone: "tiger080227.shop" always_nxdomain
 local-zone: "tight-abroad.pro" always_nxdomain
+local-zone: "tilljoyfully.com" always_nxdomain
 local-zone: "tired-agency.com" always_nxdomain
 local-zone: "titangelgold.pro" always_nxdomain
 local-zone: "titanpush.com.br" always_nxdomain
@@ -19118,6 +19219,8 @@ local-zone: "unselfishfun.pro" always_nxdomain
 local-zone: "untimely-way.pro" always_nxdomain
 local-zone: "untriedcause.pro" always_nxdomain
 local-zone: "unwelcometry.pro" always_nxdomain
+local-zone: "upbeatspring.com" always_nxdomain
+local-zone: "upwardlywell.com" always_nxdomain
 local-zone: "usable-hello.com" always_nxdomain
 local-zone: "used-feeling.pro" always_nxdomain
 local-zone: "usemedinacom.com" always_nxdomain
@@ -19781,6 +19884,7 @@ local-zone: "anchored-sell.com" always_nxdomain
 local-zone: "anchortraffic.com" always_nxdomain
 local-zone: "ancientbranch.com" always_nxdomain
 local-zone: "angeliccounty.pro" always_nxdomain
+local-zone: "angrilybefore.com" always_nxdomain
 local-zone: "animated-bill.pro" always_nxdomain
 local-zone: "api.bridgeoos.com" always_nxdomain
 local-zone: "api.reviews.co.uk" always_nxdomain
@@ -19797,6 +19901,7 @@ local-zone: "arabs.nodzway.com" always_nxdomain
 local-zone: "a.reissue2871.xyz" always_nxdomain
 local-zone: "arnoldfurnace.com" always_nxdomain
 local-zone: "aromaticpoint.com" always_nxdomain
+local-zone: "aroundwhoever.com" always_nxdomain
 local-zone: "arwartortleer.com" always_nxdomain
 local-zone: "ascc.javquick.com" always_nxdomain
 local-zone: "ashamedleague.pro" always_nxdomain
@@ -20055,6 +20160,7 @@ local-zone: "crystalstatus.com" always_nxdomain
 local-zone: "cultivatedcan.pro" always_nxdomain
 local-zone: "cultivatedfix.pro" always_nxdomain
 local-zone: "customerlobby.com" always_nxdomain
+local-zone: "cyclonebamboo.com" always_nxdomain
 local-zone: "dailydesigned.com" always_nxdomain
 local-zone: "daily.yubanet.com" always_nxdomain
 local-zone: "dandlooke-bid.com" always_nxdomain
@@ -20362,6 +20468,7 @@ local-zone: "infantile-dot.pro" always_nxdomain
 local-zone: "infinityhedge.com" always_nxdomain
 local-zone: "infinity-info.com" always_nxdomain
 local-zone: "infobahnworld.com" always_nxdomain
+local-zone: "inkrootganof.cyou" always_nxdomain
 local-zone: "inmotiongroup.com" always_nxdomain
 local-zone: "inner-active.mobi" always_nxdomain
 local-zone: "innismaggiore.com" always_nxdomain
@@ -20481,6 +20588,7 @@ local-zone: "mauricedesign.com" always_nxdomain
 local-zone: "mavenadagency.com" always_nxdomain
 local-zone: "mb-cdn.stocard.de" always_nxdomain
 local-zone: "mcs.tobsnssdk.com" always_nxdomain
+local-zone: "meanwhilelest.com" always_nxdomain
 local-zone: "medfoodsafety.com" always_nxdomain
 local-zone: "mediaathay.org.uk" always_nxdomain
 local-zone: "mediaboxoffice.in" always_nxdomain
@@ -20616,6 +20724,7 @@ local-zone: "partnershipme.com" always_nxdomain
 local-zone: "partsa.nikkei.com" always_nxdomain
 local-zone: "pas.findmyhome.at" always_nxdomain
 local-zone: "pbc.investors.com" always_nxdomain
+local-zone: "peacefulmanta.com" always_nxdomain
 local-zone: "peaceful-room.pro" always_nxdomain
 local-zone: "perfectmarket.com" always_nxdomain
 local-zone: "permutive.them.us" always_nxdomain
@@ -20642,6 +20751,7 @@ local-zone: "place.alitrip.com" always_nxdomain
 local-zone: "plaintive-gap.pro" always_nxdomain
 local-zone: "plarimoexocli.com" always_nxdomain
 local-zone: "playwiremedia.com" always_nxdomain
+local-zone: "pleasantocean.com" always_nxdomain
 local-zone: "pleasantquote.pro" always_nxdomain
 local-zone: "pluginnetwork.net" always_nxdomain
 local-zone: "pluginsjquery.com" always_nxdomain
@@ -20718,6 +20828,7 @@ local-zone: "qpidaffiliate.com" always_nxdomain
 local-zone: "qualifiedblog.com" always_nxdomain
 local-zone: "quangcaodantri.vn" always_nxdomain
 local-zone: "quickadsmedia.com" always_nxdomain
+local-zone: "quietlythough.com" always_nxdomain
 local-zone: "quirky-bottle.pro" always_nxdomain
 local-zone: "qzhwkhkpnpjxq.com" always_nxdomain
 local-zone: "radiumonelabs.com" always_nxdomain
@@ -20765,6 +20876,7 @@ local-zone: "revive.rtvohub.nl" always_nxdomain
 local-zone: "reviveservers.com" always_nxdomain
 local-zone: "revive.theater.hu" always_nxdomain
 local-zone: "revolveagency.com" always_nxdomain
+local-zone: "rewardingfill.com" always_nxdomain
 local-zone: "rhythmxchange.com" always_nxdomain
 local-zone: "richpushtoday.com" always_nxdomain
 local-zone: "rideblackbird.com" always_nxdomain
@@ -20798,8 +20910,10 @@ local-zone: "scapesolutions.in" always_nxdomain
 local-zone: "scenicapparel.com" always_nxdomain
 local-zone: "scenicchicago.com" always_nxdomain
 local-zone: "scentedkindly.com" always_nxdomain
+local-zone: "scientificfor.com" always_nxdomain
 local-zone: "scintilladigi.com" always_nxdomain
 local-zone: "scornfultrain.pro" always_nxdomain
+local-zone: "scroopganges.rest" always_nxdomain
 local-zone: "seal.alphassl.com" always_nxdomain
 local-zone: "seal-blue.bbb.org" always_nxdomain
 local-zone: "seal.digicert.com" always_nxdomain
@@ -20882,7 +20996,9 @@ local-zone: "spectrumreach.com" always_nxdomain
 local-zone: "spicy-purpose.com" always_nxdomain
 local-zone: "spicyresource.pro" always_nxdomain
 local-zone: "spirteddvaita.com" always_nxdomain
+local-zone: "splendidaspen.com" always_nxdomain
 local-zone: "splendid-lake.pro" always_nxdomain
+local-zone: "splendidstone.com" always_nxdomain
 local-zone: "spmstrategies.com" always_nxdomain
 local-zone: "spokesmazed.click" always_nxdomain
 local-zone: "sponsors.aaos.org" always_nxdomain
@@ -20906,7 +21022,6 @@ local-zone: "static.virgul.com" always_nxdomain
 local-zone: "static.whisbi.com" always_nxdomain
 local-zone: "steel-savings.com" always_nxdomain
 local-zone: "stepwisevideo.com" always_nxdomain
-local-zone: "stg.html-load.com" always_nxdomain
 local-zone: "st.go-static.info" always_nxdomain
 local-zone: "stormplace.online" always_nxdomain
 local-zone: "strange-strip.pro" always_nxdomain
@@ -21069,6 +21184,7 @@ local-zone: "whisperedgolf.com" always_nxdomain
 local-zone: "whiteboxtrack.com" always_nxdomain
 local-zone: "whitelist-pro.com" always_nxdomain
 local-zone: "white-vehicle.com" always_nxdomain
+local-zone: "whoeverbeyond.com" always_nxdomain
 local-zone: "wholeshopping.pro" always_nxdomain
 local-zone: "why360durango.com" always_nxdomain
 local-zone: "whywolveshowl.com" always_nxdomain
@@ -21137,6 +21253,7 @@ local-zone: "214interactive.com" always_nxdomain
 local-zone: "32998zubo36283.com" always_nxdomain
 local-zone: "3headedmonster.com" always_nxdomain
 local-zone: "3lanemarketing.com" always_nxdomain
+local-zone: "7zew4rv5fvpp4f.cfd" always_nxdomain
 local-zone: "a1w3m3e3.aacdn.net" always_nxdomain
 local-zone: "a235.lmtonline.com" always_nxdomain
 local-zone: "a235.newstimes.com" always_nxdomain
@@ -21612,6 +21729,7 @@ local-zone: "bidsuggestions.com" always_nxdomain
 local-zone: "bigfishapparel.com" always_nxdomain
 local-zone: "billionstarads.com" always_nxdomain
 local-zone: "bit-multimedia.com" always_nxdomain
+local-zone: "blindlyandpfft.com" always_nxdomain
 local-zone: "blissfullagoon.com" always_nxdomain
 local-zone: "blitzcampaigns.com" always_nxdomain
 local-zone: "blockboardtech.com" always_nxdomain
@@ -21622,6 +21740,7 @@ local-zone: "blog.zimaboard.com" always_nxdomain
 local-zone: "bloomforbrands.com" always_nxdomain
 local-zone: "blotecardthumb.com" always_nxdomain
 local-zone: "blow.week1time.com" always_nxdomain
+local-zone: "bluebellwillow.com" always_nxdomain
 local-zone: "bluetrackmedia.com" always_nxdomain
 local-zone: "boilingmadsoup.com" always_nxdomain
 local-zone: "bold-potential.com" always_nxdomain
@@ -21842,6 +21961,7 @@ local-zone: "ecstaticreveal.pro" always_nxdomain
 local-zone: "edesign-agency.com" always_nxdomain
 local-zone: "edit-review.online" always_nxdomain
 local-zone: "edmarketing.agency" always_nxdomain
+local-zone: "efficientdenim.com" always_nxdomain
 local-zone: "egyptadvertise.com" always_nxdomain
 local-zone: "elderly-device.pro" always_nxdomain
 local-zone: "elinfinitoindia.in" always_nxdomain
@@ -21868,6 +21988,7 @@ local-zone: "enspyredigital.com" always_nxdomain
 local-zone: "envious-impact.pro" always_nxdomain
 local-zone: "epickmarketing.com" always_nxdomain
 local-zone: "equal-engineer.pro" always_nxdomain
+local-zone: "ern7853ruxeghm.cfd" always_nxdomain
 local-zone: "eroadvertising.com" always_nxdomain
 local-zone: "eskaymarketing.com" always_nxdomain
 local-zone: "eskimocreative.com" always_nxdomain
@@ -22072,6 +22193,7 @@ local-zone: "jitterystation.com" always_nxdomain
 local-zone: "johannes.voith.com" always_nxdomain
 local-zone: "joozmfyrmspbnm.com" always_nxdomain
 local-zone: "jouwaikekaivep.net" always_nxdomain
+local-zone: "joviallysafely.com" always_nxdomain
 local-zone: "joyous-storage.pro" always_nxdomain
 local-zone: "jrmadvertising.com" always_nxdomain
 local-zone: "jsonads.upnerd.net" always_nxdomain
@@ -22345,6 +22467,7 @@ local-zone: "qwrsuhuuxtafcn.com" always_nxdomain
 local-zone: "rackforstorage.com" always_nxdomain
 local-zone: "radioadnetwork.com" always_nxdomain
 local-zone: "ragged-balance.pro" always_nxdomain
+local-zone: "rainstormbloom.com" always_nxdomain
 local-zone: "rallyad-server.net" always_nxdomain
 local-zone: "rankortbdirect.com" always_nxdomain
 local-zone: "rapidfoxengine.com" always_nxdomain
@@ -22650,6 +22773,7 @@ local-zone: "vivid-proposal.pro" always_nxdomain
 local-zone: "vjopuvukfukqub.com" always_nxdomain
 local-zone: "wakuhyfeserucu.com" always_nxdomain
 local-zone: "warpedguidance.com" always_nxdomain
+local-zone: "waterfallalder.com" always_nxdomain
 local-zone: "waterloggedcar.pro" always_nxdomain
 local-zone: "waymarscoin.online" always_nxdomain
 local-zone: "wearadmiration.com" always_nxdomain
@@ -23163,6 +23287,7 @@ local-zone: "andersondesigns.com" always_nxdomain
 local-zone: "anewfeedliberty.com" always_nxdomain
 local-zone: "anguished-phone.pro" always_nxdomain
 local-zone: "anguished-total.pro" always_nxdomain
+local-zone: "annualrallybran.com" always_nxdomain
 local-zone: "antflip-portal.info" always_nxdomain
 local-zone: "anuncios.likeweb.mx" always_nxdomain
 local-zone: "api.adultsclips.com" always_nxdomain
@@ -23191,6 +23316,7 @@ local-zone: "attirecideryeah.com" always_nxdomain
 local-zone: "authoradnetwork.com" always_nxdomain
 local-zone: "automaticcorner.com" always_nxdomain
 local-zone: "avainfluvaccine.com" always_nxdomain
+local-zone: "aviatorgragers.cyou" always_nxdomain
 local-zone: "b8i2q.gaypornhd.com" always_nxdomain
 local-zone: "banner.barelist.com" always_nxdomain
 local-zone: "banner.cinefilos.it" always_nxdomain
@@ -23200,6 +23326,7 @@ local-zone: "banner.gnjoy.com.tw" always_nxdomain
 local-zone: "banner.hana-mail.jp" always_nxdomain
 local-zone: "banneri.itdesign.me" always_nxdomain
 local-zone: "banner.mediawork.ch" always_nxdomain
+local-zone: "banners.banclip.com" always_nxdomain
 local-zone: "banner.shoozies.net" always_nxdomain
 local-zone: "banners.iexmedia.nl" always_nxdomain
 local-zone: "banners.news1.co.il" always_nxdomain
@@ -23469,6 +23596,7 @@ local-zone: "eyfeknffvosjl.space" always_nxdomain
 local-zone: "fabulousbooking.com" always_nxdomain
 local-zone: "faithfulevening.com" always_nxdomain
 local-zone: "faktoryshowroom.com" always_nxdomain
+local-zone: "falsifyprobable.com" always_nxdomain
 local-zone: "familiar-common.com" always_nxdomain
 local-zone: "fancieswameful.cyou" always_nxdomain
 local-zone: "fanza.yoshiclub.xyz" always_nxdomain
@@ -23514,6 +23642,7 @@ local-zone: "getsatisfaction.com" always_nxdomain
 local-zone: "giantaffiliates.com" always_nxdomain
 local-zone: "giddypercentage.pro" always_nxdomain
 local-zone: "girls-affiliate.com" always_nxdomain
+local-zone: "gladlythattoady.com" always_nxdomain
 local-zone: "glaza-bolyat.online" always_nxdomain
 local-zone: "globaladnetwork.net" always_nxdomain
 local-zone: "glossy-vacation.pro" always_nxdomain
@@ -23946,6 +24075,7 @@ local-zone: "smart.compassus.com" always_nxdomain
 local-zone: "smart.idealista.com" always_nxdomain
 local-zone: "snarling-dinner.pro" always_nxdomain
 local-zone: "socialbars-web5.com" always_nxdomain
+local-zone: "softlyextremely.com" always_nxdomain
 local-zone: "solosduetstrios.com" always_nxdomain
 local-zone: "sorrowfulcredit.pro" always_nxdomain
 local-zone: "soulful-contact.com" always_nxdomain
@@ -24003,6 +24133,7 @@ local-zone: "tesanadservices.com" always_nxdomain
 local-zone: "test-ad.lucia-c.com" always_nxdomain
 local-zone: "thanhcongdesign.com" always_nxdomain
 local-zone: "thedatapulseapp.com" always_nxdomain
+local-zone: "theeverydayplay.com" always_nxdomain
 local-zone: "thegermanemedia.com" always_nxdomain
 local-zone: "thegrasshoppers.biz" always_nxdomain
 local-zone: "themarketingclub.co" always_nxdomain
@@ -24146,11 +24277,13 @@ local-zone: "wt.omnisendlink.com" always_nxdomain
 local-zone: "www1.appyssinia.com" always_nxdomain
 local-zone: "www2.wszczecinie.pl" always_nxdomain
 local-zone: "xenethmarketing.com" always_nxdomain
+local-zone: "xrzjycxdmuzlq.space" always_nxdomain
 local-zone: "xtmtp.transhero.com" always_nxdomain
 local-zone: "yearly-training.pro" always_nxdomain
 local-zone: "yearly-weakness.com" always_nxdomain
 local-zone: "yellowishbitter.pro" always_nxdomain
 local-zone: "yesmarketing.com.au" always_nxdomain
+local-zone: "ymgzzyanmuood.space" always_nxdomain
 local-zone: "yotta.scrolller.com" always_nxdomain
 local-zone: "yugo9nkh7jcchh.rest" always_nxdomain
 local-zone: "z.allopurinoll.shop" always_nxdomain
@@ -24568,6 +24701,7 @@ local-zone: "boxycupbearerjot.com" always_nxdomain
 local-zone: "brandmarketmedia.com" always_nxdomain
 local-zone: "brandnbusiness.co.in" always_nxdomain
 local-zone: "brightcomparison.pro" always_nxdomain
+local-zone: "brilliantfaronly.com" always_nxdomain
 local-zone: "brm68.xnxx-hindi.com" always_nxdomain
 local-zone: "broadensilkslush.com" always_nxdomain
 local-zone: "broadwavestudios.com" always_nxdomain
@@ -24907,6 +25041,7 @@ local-zone: "newsconcierge.com.au" always_nxdomain
 local-zone: "newwavemarketing.org" always_nxdomain
 local-zone: "nirshproductions.com" always_nxdomain
 local-zone: "nj.finegardening.com" always_nxdomain
+local-zone: "noisilyinstantly.com" always_nxdomain
 local-zone: "northamericatalk.com" always_nxdomain
 local-zone: "notablechemistry.pro" always_nxdomain
 local-zone: "notablespiritual.pro" always_nxdomain
@@ -24999,6 +25134,7 @@ local-zone: "prop.igvofficial.com" always_nxdomain
 local-zone: "prop.nbaanalysis.net" always_nxdomain
 local-zone: "prop.ukobserver.news" always_nxdomain
 local-zone: "prospectsolutions.ca" always_nxdomain
+local-zone: "protectioncleave.com" always_nxdomain
 local-zone: "proventusquantum.com" always_nxdomain
 local-zone: "proxena-adserver.com" always_nxdomain
 local-zone: "proxywood-box.online" always_nxdomain
@@ -27423,6 +27559,7 @@ local-zone: "fridayrefractscorer.com" always_nxdomain
 local-zone: "frozenpayerpregnant.com" always_nxdomain
 local-zone: "fsad.trafficmanager.net" always_nxdomain
 local-zone: "fullcreamaffiliates.com" always_nxdomain
+local-zone: "futureofgamingtech.cyou" always_nxdomain
 local-zone: "gemtun.ctnewsjunkie.com" always_nxdomain
 local-zone: "genesiscreatescolor.com" always_nxdomain
 local-zone: "glacier-advertising.com" always_nxdomain
@@ -27914,6 +28051,7 @@ local-zone: "cheeseoverlordsaline.com" always_nxdomain
 local-zone: "chuteslicingsmuggler.com" always_nxdomain
 local-zone: "circulation.destentor.nl" always_nxdomain
 local-zone: "citadelexampleruckus.com" always_nxdomain
+local-zone: "clackedbowieinfulae.cyou" always_nxdomain
 local-zone: "clearbidtechnologies.com" always_nxdomain
 local-zone: "cliquemottoviscosity.com" always_nxdomain
 local-zone: "clubstatic.excelhome.net" always_nxdomain
@@ -29707,6 +29845,7 @@ local-zone: "grapefruit6705068.brizy.site" always_nxdomain
 local-zone: "heraldtribunemediasource.com" always_nxdomain
 local-zone: "honorable-responsibility.pro" always_nxdomain
 local-zone: "http-f-darwin.hulustream.com" always_nxdomain
+local-zone: "insolubledoomedbenignity.com" always_nxdomain
 local-zone: "insubstantialopportunity.pro" always_nxdomain
 local-zone: "islamiclyricallyvariable.com" always_nxdomain
 local-zone: "jobs.educationweekjobs.co.uk" always_nxdomain
@@ -31229,6 +31368,7 @@ local-zone: "cs1979sbeda.customguide-build.net" always_nxdomain
 local-zone: "doubleclick.thirdparty.ooyala.com" always_nxdomain
 local-zone: "engagefront.theweathernetwork.com" always_nxdomain
 local-zone: "eurocookie.galilcloud.wixapps.net" always_nxdomain
+local-zone: "fcv4gntntz9j9i2529pzmv3fqo8e.rest" always_nxdomain
 local-zone: "fundingchoicesmessages.google.com" always_nxdomain
 local-zone: "libs.platform.californiatimes.com" always_nxdomain
 local-zone: "marketplace.digitalfirstmedia.com" always_nxdomain
@@ -31561,6 +31701,7 @@ local-zone: "asia-southeast1-gae-redirector-prod.cloudfunctions.net" always_nxdo
 local-zone: "adwombat-services-470191665.us-east-1.elb.amazonaws.com" always_nxdomain
 local-zone: "adserver-vpc-alb-3-917510562.us-east-1.elb.amazonaws.com" always_nxdomain
 local-zone: "atlassian-cookies.prod-east.frontend.public.atl-paas.net" always_nxdomain
+local-zone: "52bba41f4c0e048df22235447f6050b1.r2.cloudflarestorage.com" always_nxdomain
 local-zone: "adserver-vpc-alb-0-2072243822.us-east-1.elb.amazonaws.com" always_nxdomain
 local-zone: "adserver-vpc-alb-1-2048135467.us-east-1.elb.amazonaws.com" always_nxdomain
 local-zone: "adserver-vpc-alb-2-1898430250.us-east-1.elb.amazonaws.com" always_nxdomain
