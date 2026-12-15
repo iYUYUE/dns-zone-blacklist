@@ -1457,6 +1457,7 @@ local-zone: "ewcqq.com" always_refuse
 local-zone: "ewwhk.com" always_refuse
 local-zone: "exads.com" always_refuse
 local-zone: "exclk.com" always_refuse
+local-zone: "exeke.com" always_refuse
 local-zone: "extend.tv" always_refuse
 local-zone: "ezadz.net" always_refuse
 local-zone: "ezmob.com" always_refuse
@@ -5395,6 +5396,7 @@ local-zone: "araplhn.org" always_refuse
 local-zone: "arc.msn.com" always_refuse
 local-zone: "a.redd.porn" always_refuse
 local-zone: "a.refia.xyz" always_refuse
+local-zone: "ariopro.com" always_refuse
 local-zone: "arjokas.com" always_refuse
 local-zone: "arkeero.com" always_refuse
 local-zone: "arkeleu.com" always_refuse
@@ -10783,6 +10785,7 @@ local-zone: "clickfuse.com" always_refuse
 local-zone: "clickpush.net" always_refuse
 local-zone: "clicktech.com" always_refuse
 local-zone: "clickwerx.net" always_refuse
+local-zone: "clicterra.com" always_refuse
 local-zone: "clixandco.com" always_refuse
 local-zone: "clixvista.com" always_refuse
 local-zone: "clixwells.com" always_refuse
@@ -12764,6 +12767,7 @@ local-zone: "adservtday.com" always_refuse
 local-zone: "adsettings.com" always_refuse
 local-zone: "ads.eurocom.bg" always_refuse
 local-zone: "ads.exakt24.se" always_refuse
+local-zone: "ads.fbplay.vip" always_refuse
 local-zone: "ads.fedsun.org" always_refuse
 local-zone: "ads.ffxiah.com" always_refuse
 local-zone: "adsflyhigh.com" always_refuse
@@ -13091,6 +13095,7 @@ local-zone: "beachfront.com" always_refuse
 local-zone: "beacon.flow.io" always_refuse
 local-zone: "beaconpush.com" always_refuse
 local-zone: "bearscutte.com" always_refuse
+local-zone: "beautylulu.com" always_refuse
 local-zone: "beavertron.com" always_refuse
 local-zone: "bebreloomr.com" always_refuse
 local-zone: "becausepop.com" always_refuse
@@ -13262,6 +13267,7 @@ local-zone: "clickbanner.gr" always_refuse
 local-zone: "clickbooth.com" always_refuse
 local-zone: "clickermob.com" always_refuse
 local-zone: "clickfetti.com" always_refuse
+local-zone: "clickgenee.com" always_refuse
 local-zone: "clickiocmp.com" always_refuse
 local-zone: "clickmenia.com" always_refuse
 local-zone: "clickmon.co.kr" always_refuse
@@ -15411,6 +15417,7 @@ local-zone: "adz.wattpad.com" always_refuse
 local-zone: "adzworld.online" always_refuse
 local-zone: "aff-handler.com" always_refuse
 local-zone: "affiliate-b.com" always_refuse
+local-zone: "agaenteitor.com" always_refuse
 local-zone: "agency09.com.au" always_refuse
 local-zone: "agencyforty.com" always_refuse
 local-zone: "agencysquid.com" always_refuse
@@ -16110,6 +16117,7 @@ local-zone: "gotechnology.io" always_refuse
 local-zone: "go.vidspass.com" always_refuse
 local-zone: "gpartner.com.pl" always_refuse
 local-zone: "gpsecureads.com" always_refuse
+local-zone: "grandaction.org" always_refuse
 local-zone: "graveescape.pro" always_refuse
 local-zone: "gravitygive.com" always_refuse
 local-zone: "gravitykick.com" always_refuse
@@ -16977,6 +16985,7 @@ local-zone: "swiftvolume.com" always_refuse
 local-zone: "swift-weird.com" always_refuse
 local-zone: "switchadhub.com" always_refuse
 local-zone: "sync.shinobi.jp" always_refuse
+local-zone: "syndorlyth.info" always_refuse
 local-zone: "taboola-ocm.com" always_refuse
 local-zone: "tacojournal.com" always_refuse
 local-zone: "tagcombiner.com" always_refuse
@@ -20081,6 +20090,7 @@ local-zone: "cdn.flixtrial.com" always_refuse
 local-zone: "cdn.sentinelp.com" always_refuse
 local-zone: "cdn.trblocked.com" always_refuse
 local-zone: "centurionmedia.co" always_refuse
+local-zone: "certainlywhen.com" always_refuse
 local-zone: "c.gazetevatan.com" always_refuse
 local-zone: "c.gotoxxxtube.com" always_refuse
 local-zone: "chademocharge.com" always_refuse
@@ -20139,6 +20149,7 @@ local-zone: "connectashelf.com" always_refuse
 local-zone: "connect.cdnsb.net" always_refuse
 local-zone: "consentassist.com" always_refuse
 local-zone: "consentmanager.de" always_refuse
+local-zone: "consequentlys.com" always_refuse
 local-zone: "consumedmedia.com" always_refuse
 local-zone: "content.acc-hd.de" always_refuse
 local-zone: "contentcamera.com" always_refuse
@@ -22249,9 +22260,11 @@ local-zone: "jsonads.upnerd.net" always_refuse
 local-zone: "jubilantlagoon.com" always_refuse
 local-zone: "juveniletennis.com" always_refuse
 local-zone: "jyhghrqqtoaef.site" always_refuse
+local-zone: "kahzlsujylqiqe.com" always_refuse
 local-zone: "key.sexymovie.name" always_refuse
 local-zone: "kfrvhjpthtddk.site" always_refuse
 local-zone: "kibbleandbytes.com" always_refuse
+local-zone: "kidsworldshoes.com" always_refuse
 local-zone: "kindadnetworks.com" always_refuse
 local-zone: "kindheartedice.pro" always_refuse
 local-zone: "kingyonlendir.link" always_refuse
@@ -22579,6 +22592,7 @@ local-zone: "rubiconproject.com" always_refuse
 local-zone: "rubiconproject.net" always_refuse
 local-zone: "rubyswinehouse.com" always_refuse
 local-zone: "rundown-employ.pro" always_refuse
+local-zone: "runreact.b-cdn.net" always_refuse
 local-zone: "ruralhistorian.com" always_refuse
 local-zone: "rushadvertising.ae" always_refuse
 local-zone: "rvv3.pdnegocios.cl" always_refuse
@@ -25015,6 +25029,7 @@ local-zone: "jealouschallenge.pro" always_refuse
 local-zone: "joinsafelyonline.com" always_refuse
 local-zone: "jpnj.hotpornfile.org" always_refuse
 local-zone: "jubilantpinnacle.com" always_refuse
+local-zone: "jumpy-leadership.com" always_refuse
 local-zone: "juvenile-display.pro" always_refuse
 local-zone: "kernelstubulet.click" always_refuse
 local-zone: "keystoneadagency.com" always_refuse
@@ -28272,6 +28287,7 @@ local-zone: "prajapatiadvertising.com" always_refuse
 local-zone: "prebid.netaddiction.tech" always_refuse
 local-zone: "prebid.postindustria.com" always_refuse
 local-zone: "prebid.spacecowmedia.com" always_refuse
+local-zone: "probable-alternative.com" always_refuse
 local-zone: "projectagoraservices.com" always_refuse
 local-zone: "promote.melangeandco.com" always_refuse
 local-zone: "promotion.bookmyshow.com" always_refuse
