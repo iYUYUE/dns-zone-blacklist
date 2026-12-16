@@ -31739,6 +31739,7 @@ local-zone: "ecommplugins-trustboxsettings.trustpilot.com" always_refuse
 local-zone: "moda-cdp-message-prd-7jirubb0.uc.gateway.dev" always_refuse
 local-zone: "mtools-article-search.dickssportinggoods.com" always_refuse
 local-zone: "promo.lab-alimentation-nouvelle-aquitaine.fr" always_refuse
+local-zone: "strib-advertising.s3.us-west-2.amazonaws.com" always_refuse
 local-zone: "video-previews-cdn.production-public.tubi.io" always_refuse
 local-zone: "2betadservice.s3-ap-northeast-1.amazonaws.com" always_refuse
 local-zone: "2betadservice.s3.ap-northeast-1.amazonaws.com" always_refuse

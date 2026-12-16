@@ -31739,6 +31739,7 @@ local-zone: "ecommplugins-trustboxsettings.trustpilot.com" always_nxdomain
 local-zone: "moda-cdp-message-prd-7jirubb0.uc.gateway.dev" always_nxdomain
 local-zone: "mtools-article-search.dickssportinggoods.com" always_nxdomain
 local-zone: "promo.lab-alimentation-nouvelle-aquitaine.fr" always_nxdomain
+local-zone: "strib-advertising.s3.us-west-2.amazonaws.com" always_nxdomain
 local-zone: "video-previews-cdn.production-public.tubi.io" always_nxdomain
 local-zone: "2betadservice.s3-ap-northeast-1.amazonaws.com" always_nxdomain
 local-zone: "2betadservice.s3.ap-northeast-1.amazonaws.com" always_nxdomain

@@ -31739,6 +31739,7 @@ zone "ecommplugins-trustboxsettings.trustpilot.com" { type master; notify no; fi
 zone "moda-cdp-message-prd-7jirubb0.uc.gateway.dev" { type master; notify no; file "null.zone.file"; };
 zone "mtools-article-search.dickssportinggoods.com" { type master; notify no; file "null.zone.file"; };
 zone "promo.lab-alimentation-nouvelle-aquitaine.fr" { type master; notify no; file "null.zone.file"; };
+zone "strib-advertising.s3.us-west-2.amazonaws.com" { type master; notify no; file "null.zone.file"; };
 zone "video-previews-cdn.production-public.tubi.io" { type master; notify no; file "null.zone.file"; };
 zone "2betadservice.s3-ap-northeast-1.amazonaws.com" { type master; notify no; file "null.zone.file"; };
 zone "2betadservice.s3.ap-northeast-1.amazonaws.com" { type master; notify no; file "null.zone.file"; };
