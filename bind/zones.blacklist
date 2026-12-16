@@ -13276,6 +13276,7 @@ zone "clickmyads.com" { type master; notify no; file "null.zone.file"; };
 zone "click-plus.net" { type master; notify no; file "null.zone.file"; };
 zone "click-push.com" { type master; notify no; file "null.zone.file"; };
 zone "clickranco.com" { type master; notify no; file "null.zone.file"; };
+zone "clickriver.xyz" { type master; notify no; file "null.zone.file"; };
 zone "clicksmedia.in" { type master; notify no; file "null.zone.file"; };
 zone "clicktimes.bid" { type master; notify no; file "null.zone.file"; };
 zone "clicktrade.com" { type master; notify no; file "null.zone.file"; };
