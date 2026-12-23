@@ -15669,6 +15669,7 @@ zone "calmstudent.com" { type master; notify no; file "null.zone.file"; };
 zone "candid-cell.pro" { type master; notify no; file "null.zone.file"; };
 zone "can-digital.net" { type master; notify no; file "null.zone.file"; };
 zone "cannaclicks.com" { type master; notify no; file "null.zone.file"; };
+zone "capablescarf.me" { type master; notify no; file "null.zone.file"; };
 zone "cap-cap-pop.com" { type master; notify no; file "null.zone.file"; };
 zone "cardio-vax.info" { type master; notify no; file "null.zone.file"; };
 zone "career-mesh.com" { type master; notify no; file "null.zone.file"; };
