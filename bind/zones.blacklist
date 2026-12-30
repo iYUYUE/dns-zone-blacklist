@@ -13713,6 +13713,7 @@ zone "guvmmaolnk.com" { type master; notify no; file "null.zone.file"; };
 zone "gysa-roi.space" { type master; notify no; file "null.zone.file"; };
 zone "h5r2dzdwqk.com" { type master; notify no; file "null.zone.file"; };
 zone "handy-beat.pro" { type master; notify no; file "null.zone.file"; };
+zone "handymanta.com" { type master; notify no; file "null.zone.file"; };
 zone "harpsocial.com" { type master; notify no; file "null.zone.file"; };
 zone "harris-hmg.com" { type master; notify no; file "null.zone.file"; };
 zone "harsh-dust.com" { type master; notify no; file "null.zone.file"; };
